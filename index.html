@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HO TECH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="HO TECH home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" role="img" aria-hidden="true">
+              <path
+                d="M5 5h5.2v8.3h11.6V5H27v22h-5.2v-8.7H10.2V27H5Z"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">HO TECH</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#">Listings</a>
+          <a href="#">List property</a>
+          <a href="#">About us</a>
+          <a href="#">Contact us</a>
+        </nav>
+
+        <div class="site-actions">
+          <button class="language-button" type="button" aria-label="Select language">
+            <span class="flag flag-uk" aria-hidden="true"></span>
+            <span>English</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M5.25 7.5 10 12.25 14.75 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" />
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="mobile-menu" id="primary-menu">
+        <button class="mobile-menu-backdrop" type="button" aria-label="Close menu"></button>
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#">Listings</a>
+          <a href="#">List property</a>
+          <a href="#">About us</a>
+          <a href="#">Contact us</a>
+        </nav>
+      </div>
+
+      <main>
+        <section class="hero reveal">
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="eyebrow reveal-item">dwell with ease</p>
+            <h1 class="reveal-item">
+              Put your property
+              <br />
+              on the <span>world's</span>
+              <br />
+              <span>stage</span>
+            </h1>
+            <p class="hero-copy reveal-item">
+              Welcome to HO TECH, Ghana's Best Real Estate Property listing, renting, brokerage, and selling platform.
+              Showcase your properties to a global audience with captivating video tours.
+            </p>
+
+            <div class="search-panel reveal-item">
+              <div class="search-tabs" role="tablist" aria-label="Property categories">
+                <button class="tab is-active" type="button" role="tab" aria-selected="true">All</button>
+                <button class="tab" type="button" role="tab" aria-selected="false">For Sale</button>
+                <button class="tab" type="button" role="tab" aria-selected="false">For Rent</button>
+                <button class="tab" type="button" role="tab" aria-selected="false">For Short Let</button>
+              </div>
+
+              <div class="search-row">
+                <label class="search-input">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.8" fill="none" stroke="currentColor" stroke-width="2.2" />
+                    <path d="m20 20-4.1-4.1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2" />
+                  </svg>
+                  <input type="text" placeholder="eg: house at east legon" />
+                </label>
+
+                <button class="advanced-button" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7h8M16 7h4M9 7a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm-5 10h3m9 0h4m-9 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0ZM4 12h5m7 0h4m-8 0a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" />
+                  </svg>
+                  <span>Advanced</span>
+                </button>
+
+                <button class="search-submit" type="button" aria-label="Search">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.8" fill="none" stroke="currentColor" stroke-width="2.1" />
+                    <path d="m20 20-4.1-4.1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="properties-section reveal" aria-labelledby="properties-heading">
+          <div class="section-header">
+            <h2 id="properties-heading">All Properties</h2>
+            <a class="see-more" href="#">See more</a>
+          </div>
+
+          <div class="property-grid">
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Azure Crest Residences</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Cantonments, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 8,450,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80');"
+              >
+                <div class="property-watermark">EXCLUSIVE</div>
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Marina View Apartment Suites</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Airport Residential, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 3,280,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Maple Grove Townhomes</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">East Legon Hills, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 2,960,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Opal House at Ridge Square</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Ridge, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 6,180,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Palm Horizon Villa</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Trasacco Valley, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 9,740,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Westwood Family Residence</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Tema Community 25, Tema, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 2,150,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Harbor Light Penthouse</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Labone, Accra, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 5,630,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="property-card reveal-item">
+              <div
+                class="property-media"
+                style="background-image: url('https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=900&q=80');"
+              >
+                <button class="favorite-button" type="button" aria-label="Save property">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20.4 4.9 13.7a4.8 4.8 0 0 1 6.8-6.8L12 7.2l.3-.3a4.8 4.8 0 1 1 6.8 6.8Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <div class="property-body">
+                <div class="property-title-row">
+                  <h3>Golden Terrace Court</h3>
+                  <span class="property-type-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M4 20h16M6 20V8h4v12M14 20V4h4v16M9 11h1M9 14h1M9 17h1M17 7h1M17 10h1M17 13h1M17 16h1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="property-location">Takoradi Beach Road, Sekondi-Takoradi, Ghana</p>
+                <div class="property-meta">
+                  <span class="property-price">GHS 3,890,000</span>
+                  <span class="property-tag">Sale</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="categories-section reveal" aria-labelledby="categories-heading">
+          <div class="section-header categories-header">
+            <h2 id="categories-heading">Browse Categories</h2>
+            <div class="category-arrows" aria-hidden="true">
+              <button class="category-arrow" type="button" aria-label="Previous category">
+                <svg viewBox="0 0 24 24">
+                  <path d="m14.5 6.5-5 5 5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                </svg>
+              </button>
+              <button class="category-arrow" type="button" aria-label="Next category">
+                <svg viewBox="0 0 24 24">
+                  <path d="m9.5 6.5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="category-strip">
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>Villa</h3>
+                <p class="category-count">12 properties</p>
+                <p class="category-copy">Curated luxury homes with space, privacy, and bold architecture.</p>
+              </div>
+            </article>
+
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>Apartment</h3>
+                <p class="category-count">18 properties</p>
+                <p class="category-copy">Smart city living with polished interiors and convenient access.</p>
+              </div>
+            </article>
+
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>Office</h3>
+                <p class="category-count">7 properties</p>
+                <p class="category-copy">Professional spaces tailored for teams, studios, and growing brands.</p>
+              </div>
+            </article>
+
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>Land</h3>
+                <p class="category-count">9 properties</p>
+                <p class="category-copy">Prime plots for residential builds, commercial projects, or investment.</p>
+              </div>
+            </article>
+
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>Town House</h3>
+                <p class="category-count">6 properties</p>
+                <p class="category-copy">Elegant multi-level homes designed for modern family routines.</p>
+              </div>
+            </article>
+
+            <article class="category-card reveal-item">
+              <div
+                class="category-image"
+                style="background-image: url('https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80');"
+              ></div>
+              <div class="category-body">
+                <h3>House</h3>
+                <p class="category-count">14 properties</p>
+                <p class="category-copy">Comfort-first homes in established neighborhoods across Ghana.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="feature-section reveal" aria-labelledby="feature-heading">
+          <div class="feature-media-wrap reveal-item">
+            <div
+              class="feature-media"
+              style="background-image: url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80');"
+            >
+              <div class="feature-video-card">
+                <div
+                  class="feature-video-thumb"
+                  style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=80');"
+                >
+                  <button class="play-button" type="button" aria-label="Play property video">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 7.5v9l7-4.5Z" fill="currentColor" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-content reveal-item">
+            <h2 id="feature-heading">Browse through wide range of property</h2>
+            <p>
+              Explore a diverse range of properties with HO TECH. Browse homes,
+              apartments, land, and commercial spaces designed for different
+              lifestyles, goals, and budgets across Ghana.
+            </p>
+            <div class="feature-actions">
+              <a class="solid-button feature-primary" href="#">Start listing your properties</a>
+              <a class="feature-secondary" href="#">Browse Properties</a>
+            </div>
+          </div>
+        </section>
+
+        <footer class="site-footer reveal" aria-labelledby="footer-brand">
+          <div class="footer-grid">
+            <div class="footer-brand-block reveal-item">
+              <a class="brand footer-brand" href="#" aria-label="HO TECH home">
+                <span class="brand-mark" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" role="img" aria-hidden="true">
+                    <path d="M5 5h5.2v8.3h11.6V5H27v22h-5.2v-8.7H10.2V27H5Z" />
+                  </svg>
+                </span>
+                <span class="brand-text" id="footer-brand">HO TECH</span>
+              </a>
+              <p class="footer-label">Address</p>
+              <p class="footer-copy">
+                HO TECH Properties Limited is a real estate company registered in
+                Ghana with offices at 14 Boundary Road, East Legon, Accra, and an
+                international partner desk in Dallas, Texas, USA.
+              </p>
+            </div>
+
+            <div class="footer-links-block reveal-item">
+              <h3>Quick Links</h3>
+              <nav class="footer-links" aria-label="Footer links">
+                <a href="#">Terms of use</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+              </nav>
+            </div>
+
+            <div class="footer-contact-block reveal-item">
+              <h3>Stay up to date</h3>
+              <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" aria-label="Email address" />
+                <button type="submit" aria-label="Submit email">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12 20 4l-4 16-4.2-5.1L4 12Z" fill="currentColor" />
+                  </svg>
+                </button>
+              </form>
+
+              <div class="footer-contact-list">
+                <div>
+                  <p class="footer-label">Contact</p>
+                  <a href="tel:+233302555889">+233 30 255 5889</a>
+                </div>
+                <div>
+                  <p class="footer-label">Live Support</p>
+                  <a href="mailto:info@hotechproperties.com">info@hotechproperties.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>&copy; HO TECH 2026, All rights reserved</p>
+            <div class="social-links" aria-label="Social links">
+              <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13.5 21v-7h2.3l.4-2.7h-2.7V9.6c0-.8.2-1.4 1.4-1.4h1.5V5.8c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v1.8H8.2V14h2.3v7Z" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="4.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="17.2" cy="6.8" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="#" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.5 8.2a2.8 2.8 0 0 0-2-2c-1.7-.5-6.5-.5-6.5-.5s-4.8 0-6.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 3 12a29 29 0 0 0 .5 3.8 2.8 2.8 0 0 0 2 2c1.7.5 6.5.5 6.5.5s4.8 0 6.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 21 12a29 29 0 0 0-.5-3.8ZM10.3 14.9V9.1l5 2.9Z" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="#" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4.3a7.7 7.7 0 0 0-6.6 11.8L4.3 20l4-1a7.7 7.7 0 1 0 3.7-14.7Zm0 13.8a6 6 0 0 1-3.1-.9l-.2-.1-2.4.6.6-2.3-.1-.2a6 6 0 1 1 5.2 2.9Zm3.3-4.4-.8-.4c-.3-.1-.5-.2-.7.2l-.4.5c-.1.2-.3.2-.5.1a5 5 0 0 1-2.5-2.2c-.1-.2 0-.3.1-.5l.3-.4c.1-.1.1-.3 0-.5l-.4-1c-.1-.3-.3-.3-.5-.3h-.4c-.2 0-.5.1-.7.4a2.2 2.2 0 0 0-.7 1.7c0 1 .7 2.1.8 2.3.1.1 1.5 2.5 3.7 3.4.5.2 1 .4 1.4.5.6.2 1.2.1 1.7.1.5-.1 1.5-.6 1.7-1.1.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.6-.3Z" fill="currentColor" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
