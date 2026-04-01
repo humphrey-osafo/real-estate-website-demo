@@ -110,7 +110,8 @@ a {
 
 .brand-text {
   font-size: 18px;
-  font-weight: 800;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
   letter-spacing: 0.08em;
   color: #3f3f3f;
   text-transform: uppercase;
